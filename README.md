@@ -4,6 +4,7 @@ An end-to-end **Forward Deployed Engineer (FDE) project** that transforms an Age
 
 The system prioritizes private company knowledge, evaluates retrieved evidence, and uses external web search only when internal information is insufficient.
 
+![Image description](assets/Screenshot-2026-11-25-103925.png)
 ---
 
 ## 1. Business Problem
