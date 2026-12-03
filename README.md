@@ -6,6 +6,7 @@ The system prioritizes private company knowledge, evaluates retrieved evidence, 
 
 ![Project Screenshot](assets/Screenshot%202026-11-25%20103925.png)
 ![Project Screenshot](assets/Screenshot%202026-11-25%20103859.png)
+![Project Screenshot](assets/Screenshot%202026-11-25%20103806.png)
 
 ---
 
